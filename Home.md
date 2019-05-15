@@ -4,6 +4,7 @@ roscore
 
 Start Lidar:
 - ssh pi@192.168.0.175 / ssh pi@raspberrypi.local
+- pass 41m45
 - ros_catkin_ws/open_lidar.sh
 - leave open
 Stop Autonomous Life + Raise Robot
@@ -12,6 +13,7 @@ Stop Autonomous Life + Raise Robot
 
 Start environment:
 - ssh pi@192.168.0.180 
+- pass:sparc
 - ./opener/setupgpio.sh
 - leave open
 
