@@ -19,3 +19,4 @@ Start environment:
 
 On Local machine:
 - ~/workspace/amiro/amiro/start.sh
+- ~/catkin_ws/run_bridge.sh
