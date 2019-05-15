@@ -9,8 +9,10 @@ Start Lidar:
 - leave open
 
 Stop Autonomous Life + Raise Robot
-- catkin_ws/run_saved_slam.sh
-- catkin_ws/run_navigation.sh
+
+On Local machine:
+- ~/catkin_ws/run_saved_slam.sh
+- ~/catkin_ws/run_navigation.sh
 
 Start environment:
 - ssh pi@192.168.0.180 
