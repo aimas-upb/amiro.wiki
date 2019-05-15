@@ -7,9 +7,10 @@ Start Lidar:
 - pass 41m45
 - ros_catkin_ws/open_lidar.sh
 - leave open
-Stop Autonomous Life + Raise Robot
 
+Stop Autonomous Life + Raise Robot
 - catkin_ws/run_saved_slam.sh
+- catkin_ws/run_navigation.sh
 
 Start environment:
 - ssh pi@192.168.0.180 
