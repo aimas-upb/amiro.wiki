@@ -9,3 +9,11 @@ Start Lidar:
 Stop Autonomous Life + Raise Robot
 
 - catkin_ws/run_saved_slam.sh
+
+Start environment:
+- ssh pi@192.168.0.180 
+- ./opener/setupgpio.sh
+- leave open
+
+On Local machine:
+- ~/workspace/amiro/amiro/start.sh
